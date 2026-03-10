@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="https://netmirors.com.in/wp-content/uploads/2026/02/NetMirror.webp" type="image/x-icon">
+    <title>NetMirror</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: Helvetica, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-image: url("https://images.freecreatives.com/wp-content/uploads/2016/04/Download-Abstract-Color-Background.jpg");
+            background-attachment: fixed;
+            background-size: cover;
+        }
+        
+        .container {
+            width: 100%;
+            /* border: 2px solid  black; */
+            display: flex;
+            justify-content: space-around;
+            
+        }
+        
+        .card {
+            height: 400px;
+            width: 400px;
+            position: relative;
+            overflow: hidden;
+            border-radius: 20px;
+            box-shadow: 0px 0px 10px;
+            
+        }
+        
+        img {
+            height: 100%;
+            width: 100%;
+        }
+
+        .main {
+            height: 400px;
+            opacity: 0;
+            position: absolute;
+            top: -100px;
+            text-align: center;
+            transition: .5s;
+            
+            padding: 100px 10px;
+        }
+
+        .card:hover .main {
+            backdrop-filter: blur(3px);
+            transition: .5s;
+            top: 0px;
+            opacity: 1;
+        }
+
+        h1 {
+            color: white;
+        }
+
+        span {
+            color: rgb(255, 0, 0);
+        }
+
+        p {
+            color: rgb(255, 255, 255);
+            text-align: justify;
+            margin-top: 10px;
+        }
+
+        button {
+            padding: 10px;
+            border: none;
+            border-radius: 10px;
+            background-color: red;
+            margin-top: 10px;
+        }
+        a{
+            color: white;
+            font-size: 15px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <img src="https://images.justwatch.com/poster/262858624/s718/all-of-us-are-dead.jpg">
+            <div class="main">
+                <h1>ALL OF US ARE<span> DEAD</span></h1>
+                <p>2022 1 Seasons A high school becoms ground zero for a zombie virus outbreak. Trapped student must
+                    fight their way out-or turn into one of the rabid infected.</p>
+                <Button><a href="https://net20.cc/home" target="_blank">Watch Now</a></Button>
+            </div>
+        </div>
+        <div class="card">
+            <img
+                src="https://resizing.flixster.com/3kl0YaaOu8zAfi13ohK0kRnMdFc=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvMzdiMGI2YTItOWU1My00ODNkLTgzNTItOGZmNzE3Y2M0MzBiLmpwZw==">
+            <div class="main">
+                <h1>STRANGER <span>THINGS</span></h1>
+                <p>When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying
+                    supernatural forces and one strange little girl.</p>
+                <Button><a href="https://net20.cc/home" target="_blank">Watch Now</a></Button>
+            </div>
+        </div>
+        <div class="card">
+            <img
+                src="https://m.media-amazon.com/images/M/MV5BYzFmZmE3MTctYmFkMC00YjVkLWEyNTQtMTRiM2JlMWVlZmQ5XkEyXkFqcGc@._V1_.jpg">
+            <div class="main">
+                <h1>DEMON <span>CITY</span></h1>
+                <p>Framed for his family's murder and left for dead,an ex-hitman will stop at nothing to exact revenge
+                    on the masked "demons"who have taken over his city.</p>
+                <Button><a href="https://net20.cc/home" target="_blank">Watch Now</a></Button>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://image.tmdb.org/t/p/original/bFeGIqNgeXkFXnFlCq5dRWYBNnL.jpg">
+            <div class="main">
+                <h1>WEAK <span>HERO</span></h1>
+                <p>With the aid of unexpected friends,a gifted but introverted student confronts bullies and violent
+                    foes-unaware of how dangerous his world will become.</p>
+                <Button><a href="https://net20.cc/home" target="_blank">Watch Now</a></Button>
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+
+</body>
+
+</html>
